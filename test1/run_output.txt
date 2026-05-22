@@ -1,0 +1,13 @@
+Dataset loaded successfully.
+Number of training samples: 8530
+================================================================================
+Sample 1:
+Text: the rock is destined to be the 21st century's new " conan " and that he's going to make a splash even greater than arnold schwarzenegger , jean-claud van damme or steven segal .
+Label ID: 1
+Label Name: pos
+--------------------------------------------------------------------------------
+Sample 2:
+Text: the gorgeously elaborate continuation of " the lord of the rings " trilogy is so huge that a column of words cannot adequately describe co-writer/director peter jackson's expanded vision of j . r . r . tolkien's middle-earth .
+Label ID: 1
+Label Name: pos
+--------------------------------------------------------------------------------
